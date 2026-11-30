@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nuevo empleado · Northwind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pagina">
+        <main class="panel">
+
+            <!-- Pantalla 3: formulario de nuevo empleado -->
+            <form id="empForm" class="tarjeta ancha">
+                <h2>Nuevo empleado</h2>
+                <p class="subtitulo">Llena los datos para registrarlo.</p>
+
+                <div class="caja">
+                    <h3>Datos del empleado</h3>
+                    <div class="fila">
+                        <div>
+                            <label for="fName">Nombre</label>
+                            <input id="fName" maxlength="10">
+                            <div class="ayuda">Máximo 10 caracteres.</div>
+                        </div>
+                        <div>
+                            <label for="fLast">Apellido</label>
+                            <input id="fLast" maxlength="20">
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div>
+                            <label for="fTitle">Puesto</label>
+                            <input id="fTitle" maxlength="30">
+                        </div>
+                        <div>
+                            <label for="fRole">Rol</label>
+                            <select id="fRole">
+                                <option value="Employee">Empleado</option>
+                                <option value="Admin">Administrador</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="caja">
+                    <h3>Acceso al sistema</h3>
+                    <label for="fEmail">Correo</label>
+                    <input id="fEmail" type="email" maxlength="100" autocomplete="off">
+
+                    <label for="fPass">Contraseña</label>
+                    <input id="fPass" type="password" maxlength="72" autocomplete="new-password">
+                    <div class="ayuda">Mínimo 8 caracteres, con mayúscula, minúscula y número.</div>
+                </div>
+
+                <div class="acciones">
+                    <button type="button" id="btnCancelar" class="boton secundario">Cancelar</button>
+                    <button type="submit" class="boton">Registrar empleado</button>
+                </div>
+                <p id="fMsg" class="mensaje" hidden></p>
+            </form>
+
+        </main>
+    </div>
+
+    <script src="js/comun.js"></script>
+    <script src="js/nuevo-empleado.js"></script>
+</body>
+</html>
