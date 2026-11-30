@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Iniciar sesión · Northwind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pagina">
+        <main class="panel">
+
+            <!-- Pantalla 1: iniciar sesión -->
+            <form id="loginForm" class="tarjeta">
+                <h2>Iniciar sesión</h2>
+                <p class="subtitulo">Entra con tu cuenta de administrador.</p>
+
+                <label for="lEmail">Correo</label>
+                <input id="lEmail" type="email" autocomplete="username">
+
+                <label for="lPass">Contraseña</label>
+                <input id="lPass" type="password" autocomplete="current-password">
+
+                <button type="submit" class="boton">Iniciar sesión</button>
+                <p id="lMsg" class="mensaje" hidden></p>
+            </form>
+
+        </main>
+    </div>
+
+    <script src="js/comun.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
