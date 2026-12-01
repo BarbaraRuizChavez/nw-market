@@ -76,7 +76,7 @@
             f.password.value = '';
             if (widgetId !== null && window.turnstile) window.turnstile.reset(widgetId);
 
-            if (!r.ok) { window.alert(r.message); return; }
+            if (!r.ok) { N.notify(r.message, 'error'); return; }
             N.Session.set(r.data.token);
             var next = new URLSearchParams(location.search).get('next');
             location.href = /^[a-z-]+\.html$/.test(next || '') ? next : (r.data.role === 'Customer' ? 'index.html' : 'admin.html');
